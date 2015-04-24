@@ -1,3 +1,5 @@
+If you have never contributed to this app before, please see the Initial Setup Instructions.
+
 In general, there are a few best practices that will make sure everyone is on the same page.
 
 1. To make a pull request:
