@@ -8,7 +8,7 @@ You also need a **.env file**, and you'll probably need to populate it with at l
 If you don't have/don't want API keys, you can log in to the app just using an email and password, but you will still need some kind of text in the .env file or the program throws an error when you start it up.
 
 Copy/paste this to get started, and change the values if desired.
-
+```
 FACEBOOK_ID='FACEBOOK APP API KEY'
 FACEBOOK_SECRET='FACEBOOK SECRET'
 GITHUB_ID='GITHUB APP API KEY'
@@ -17,7 +17,7 @@ TWITTER_KEY='TWITTER APP API KEY'
 TWITTER_SECRET='TWITTER APP SECRET'
 GOOGLE_ID='GOOGLE APP API KEY'
 GOOGLE_SECRET='GOOGLE APP SECRET'
-
+```
 All right, great!
 
 Before running the project, you'll need to be running the Mongo server. Just type 'mongod' into your terminal. If you haven't configured Mongo it might throw an error.
